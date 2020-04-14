@@ -64,7 +64,7 @@ En este caso, definiremos un evento con los siguientes componentes:
 * Un **Subscriber** al evento, que debe instanciar al mismo y subscribir a las funciones Listen de los Listeners relacionados.
 * Según sea el caso, la definición del Evento nos permite relacionar al mismo una **definición de Clase para los datos relacionados** al mismo. En caso de no ser necesario este comportamiento, podemos hacer uso de **Señales** (en lugar de Eventos), que cumplen con una estructura similar, exceptuando la inclusión de dichos datos.
 # Caché
-Para almacenar y controlar los rooftoppers que vemos en el website, utilizamos un servicio de caché en Redis. El mismo está implementado mediante la interfaz ICacheService.
+Para almacenar y controlar los Custommers que vemos en el website, utilizamos un servicio de caché en Redis. El mismo está implementado mediante la interfaz ICacheService.
 Las keys principales a considerar son:
 * **customerById**: Set que contiene los ids de los customers almacenados
 * **customerByUuid**: Set que contiene los slugs de los customers almacenados (a modo de referencia, por la acción relacionada)
